@@ -88,6 +88,8 @@ await workflowItems.TakeAsync(me, "order", orderId, "submit", version: order.Ver
 - [Hosting](docs/hosting.md): the seams (people, sites, events, plugins), the database and migrations, units of work,
   error codes and HTTP, settings, running several servers.
 - [Troubleshooting](docs/troubleshooting.md): the messages you may meet, and what to do.
+- [For ABP developers](docs/abp-layers.md): where ABP's module layers are here, what works the ABP way, and where it
+  differs.
 
 The decisions a reader needs are in the guides and in `docs/adr`: [0001](docs/adr/0001-independent-of-any-host.md)
 says why the package knows nothing of its hosts.
